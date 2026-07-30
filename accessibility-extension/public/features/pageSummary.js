@@ -1,4 +1,4 @@
-const FEATHERLESS_API_URL2 = "https://api.featherless.ai/v1/chat/completions";
+const GEMINI_API_URL2 = "https://api.featherless.ai/v1/chat/completions";
 
 const handlePageSummary = () => {
     let overlay = document.getElementById('page-summary-overlay');

@@ -1,5 +1,5 @@
 const ELEVENLABS_API_KEY = import.meta.env.VITE_ELEVENLABS_API_KEY;
-const FEATHERLESS_API_KEY = import.meta.env.VITE_FEATHERLESS_API_KEY;
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
 async function createOffscreen() {
     if (await chrome.offscreen.hasDocument()) return;
@@ -46,7 +46,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
         fetch("https://api.featherless.ai/v1/chat/completions", {
             method: 'POST',
             headers: {
-                'Authorization': `Bearer ${FEATHERLESS_API_KEY}`,
+                'Authorization': `Bearer ${GEMINI_API_KEY}`,
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({
@@ -78,7 +78,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
         fetch("https://api.featherless.ai/v1/chat/completions", {
             method: 'POST',
             headers: {
-                'Authorization': `Bearer ${FEATHERLESS_API_KEY}`,
+                'Authorization': `Bearer ${GEMINI_API_KEY}`,
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({

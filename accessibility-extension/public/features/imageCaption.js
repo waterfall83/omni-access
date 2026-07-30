@@ -1,4 +1,4 @@
-const FEATHERLESS_API_URL = "https://api.featherless.ai/v1/chat/completions";
+const GEMINI_API_URL = "https://api.featherless.ai/v1/chat/completions";
 
 const handleImageClick = (event) => {
 
