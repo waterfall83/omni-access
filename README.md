@@ -1,9 +1,7 @@
-# Accessify: AI-powered accessibility extension
+# OmniAccess: AI-powered accessible web browsing extension
 
 ## Overview
-This platform enhances web content with AI-powered tools and accessibility features, improving readability and engagement for all users. It combines text simplification, adaptive summaries, selective text-to-speech, and smart visual aids to create a highly interactive and user-friendly experience.  
-https://devpost.com/software/accessify-6ck9f7
-https://visible-armadillo-8877.opennote.space/48d350ab-38d8-4ae6-ad5a-2e18348c0d58
+This extension, geared specifically towards individuals with visual and auditory disabilities or difficulties, aims to create a more inclusive web browsing experience for all. It enhances web content with AI-powered tools and accessibility features, combining text simplification, adaptive summaries, customizable text-to-speech, and smart visual aids to deliver a highly interactive and user-friendly experience.  
 ---
 
 ## Contributors
@@ -18,7 +16,7 @@ https://visible-armadillo-8877.opennote.space/48d350ab-38d8-4ae6-ad5a-2e18348c0d
 - ReactJS
 - JavaScript
 - ElevenLabs Text-to-Speech
-- Featherless.ai Gemma model (via HuggingFace)
+- Gemini
 
 ---
 
@@ -26,7 +24,7 @@ https://visible-armadillo-8877.opennote.space/48d350ab-38d8-4ae6-ad5a-2e18348c0d
 
 ### 1. AI-powered text processing
 - **Adaptive page summaries:** Automatically generates summaries tailored to 10 difficulty levels, from simple explanations for young readers to technical explanations for experts
-- **Selective text-to-speech:** Reads only highlighted paragraphs using ElevenLabs TTS
+- **Customizable text-to-speech:** Reads only user-selected highlighted paragraphs using ElevenLabs TTS
 - **Responsive image captioning:** Generates image descriptions based on user selection for better comprehension
 
 ### 2. Typography and readability
@@ -44,7 +42,7 @@ https://visible-armadillo-8877.opennote.space/48d350ab-38d8-4ae6-ad5a-2e18348c0d
 ## Tech Stack
 
 - **Frontend:** ReactJS, JavaScript, CSS
-- **Text processing:** Featherless.ai Gemma model (via HuggingFace) for text simplification and adaptive summaries
+- **Text processing:** Gemini model for text simplification and adaptive summaries
 - **TTS:** ElevenLabs for selective text-to-speech
 
 ---
@@ -61,7 +59,7 @@ https://visible-armadillo-8877.opennote.space/48d350ab-38d8-4ae6-ad5a-2e18348c0d
    ```
 4. Set environment variables:
    ```bash
-    REACT_APP_FEATHERLESS_API_KEY=<your_featherless_api_key>
+    REACT_APP_GEMINI_API_KEY=<your_featherless_api_key>
     REACT_APP_ELEVENLABS_API_KEY=<your_elevenlabs_api_key>
     REACT_APP_VOICE_ID=<your_voice_id>
    ```
