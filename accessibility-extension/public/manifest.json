@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Open Accessibility Tool",
+  "name": "OmniAccess",
   "version": "1.0.0",
   "description": "A suite of accessibility modifications for the web.",
   "action": {
@@ -12,8 +12,7 @@
     "storage",
     "scripting",
     "contextMenus",
-    "offscreen",
-    "activeTab"
+    "offscreen"
   ],
   "background": {
     "service_worker": "background.js",
