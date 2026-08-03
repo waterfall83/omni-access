@@ -15,8 +15,8 @@ This extension, geared specifically towards individuals with visual and auditory
 ## Technologies used
 - ReactJS
 - JavaScript
-- ElevenLabs Text-to-Speech
-- Gemini
+- WebSpeechAPI
+- Featherless AI (Gemma)
 
 ---
 
@@ -42,8 +42,8 @@ This extension, geared specifically towards individuals with visual and auditory
 ## Tech Stack
 
 - **Frontend:** ReactJS, JavaScript, CSS
-- **Text processing:** Gemini model for text simplification and adaptive summaries
-- **TTS:** ElevenLabs for selective text-to-speech
+- **Text processing:** Gemma model for text simplification and adaptive summaries
+- **TTS:** WebSpeechAPI for selective text-to-speech
 
 ---
 
@@ -59,8 +59,7 @@ This extension, geared specifically towards individuals with visual and auditory
    ```
 4. Set environment variables:
    ```bash
-    REACT_APP_GEMINI_API_KEY=<your_gemini_api_key>
-    REACT_APP_ELEVENLABS_API_KEY=<your_elevenlabs_api_key>
+    REACT_APP_GEMINI_API_KEY=<your_featherless_api_key>
     REACT_APP_VOICE_ID=<your_voice_id>
    ```
 5. Start the npm server:
